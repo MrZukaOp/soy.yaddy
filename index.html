@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yaddy – Un Paso a la Victoria</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Fondo degradado con orbes -->
+  <div class="bg-gradient" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Contenedor principal -->
+  <main class="page-wrapper">
+    <div class="card" id="main-card">
+
+      <!-- Banner con imagen real -->
+          <!-- ── Banner superior ── -->
+    <div class="banner">
+
+      <!-- Título decorativo -->
+      <div class="banner-title">
+        <span class="big">UN PASO</span>
+        <span class="small">a la victoria</span>
+      </div>
+
+      <!-- Puntos decorativos -->
+      <div class="banner-dots">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+        <!-- Avatar circular superpuesto -->
+        <div class="avatar-ring">
+          <img src="recursos/Yaddy_rosa.png" alt="Foto de perfil de Yaddy" />
+        </div>
+      </div>
+
+      <!-- Contenido -->
+      <div class="content">
+
+        <h1 class="name" id="el-name">Soy Yaddy</h1>
+        <p class="role" id="el-role">Psicóloga para Emprendedores</p>
+        <p class="tagline" id="el-tagline">Te ayudo a vencer el miedo a empezar</p>
+        <div class="divider" id="el-divider" aria-hidden="true"></div>
+
+        <!-- Botones de redes sociales -->
+        <nav class="links" aria-label="Redes sociales y recursos de Yaddy">
+
+          <!-- Instagram -->
+          <a href="https://www.instagram.com/soy.yaddy?igsh=MWd3aGk0emtzaXM3YQ%3D%3D&utm_source=qr"
+             target="_blank" rel="noopener noreferrer"
+             class="link-btn" aria-label="Ir a Instagram de Yaddy">
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+              </svg>
+            </span>
+            <span class="btn-label">Instagram</span>
+            <span class="btn-arrow">↗</span>
+          </a>
+
+          <!-- TikTok -->
+          <a href="https://www.tiktok.com/@.soyyaddy"
+             target="_blank" rel="noopener noreferrer"
+             class="link-btn" aria-label="Ir a TikTok de Yaddy">
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.79 1.54V6.79a4.85 4.85 0 01-1.02-.1z"/>
+              </svg>
+            </span>
+            <span class="btn-label">TikTok</span>
+            <span class="btn-arrow">↗</span>
+          </a>
+
+          <!-- Facebook -->
+          <a href="https://www.facebook.com/profile.php?id=61582258676341"
+             target="_blank" rel="noopener noreferrer"
+             class="link-btn" aria-label="Ir a Facebook de Yaddy">
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+              </svg>
+            </span>
+            <span class="btn-label">Facebook</span>
+            <span class="btn-arrow">↗</span>
+          </a>
+
+          <!-- Herramientas -->
+          <a href="https://drive.google.com/drive/folders/1LimWHMG8ydU32bu0ky9Leb4x8MzKrc4J"
+             target="_blank" rel="noopener noreferrer"
+             class="link-btn" aria-label="Ver herramientas de Yaddy">
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </span>
+            <span class="btn-label">Herramientas</span>
+            <span class="btn-arrow">↗</span>
+          </a>
+
+          <!-- Lunes de Victoria — enlace por agregar -->
+          <a href="#"
+             class="link-btn btn-special btn-coming-soon"
+             aria-label="Lunes de Victoria — próximamente">
+            <span class="btn-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 6 2 18 2 18 9"/>
+                <path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/>
+                <rect x="6" y="18" width="12" height="4"/>
+              </svg>
+            </span>
+            <span class="btn-label">Lunes de Victoria</span>
+            <span class="btn-badge">Próximamente</span>
+          </a>
+
+        </nav>
+
+        <footer class="page-footer" id="el-footer">
+          © 2025 Yaddy · Un Paso a la Victoria
+        </footer>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+
+  <!-- Imagen del banner inyectada como base64 -->
+<script>
+  window.BANNER_SRC = "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBIQEBAQEA8PEA8QDw8PEA8PFRIWFhURFhURFRUYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OFxAQFy0dHR";
+</script>
+
+</body>
+</html>
